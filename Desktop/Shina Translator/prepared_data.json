@@ -1,0 +1,428 @@
+{
+  "conversations": [
+    {
+      "english": "Good morning teacher",
+      "shina": "Biya bakh ustaz"
+    },
+    {
+      "english": "Good morning how are you",
+      "shina": "Biya bakh yok haal he"
+    },
+    {
+      "english": "I m fine thank you Did you complete your homework",
+      "shina": "Mu theek hans shukriya Tusay ghar ka kaam puro thoi"
+    },
+    {
+      "english": "Yes I finished it last night",
+      "shina": "Awo mus raat ga puro thumus"
+    },
+    {
+      "english": "What topic are we studying today",
+      "shina": "Ajo asay kon topic parh tho"
+    },
+    {
+      "english": "Today we will learn about Shina poetry",
+      "shina": "Ajo asay Shina shayari parh tho"
+    },
+    {
+      "english": "I love Shina poetry Can you recite a verse",
+      "shina": "Musay Shina shayari bohat pasand tho Tus ek misra suna sakotho"
+    },
+    {
+      "english": "Of course Gich doray gich phir doray phir As you sow so shall you reap",
+      "shina": "Zaroor Gich doray gich phir doray phir"
+    },
+    {
+      "english": "What does this proverb mean",
+      "shina": "Yi kahawat ka matlab kado tho"
+    },
+    {
+      "english": "It means your actions determine your future",
+      "shina": "Yi matlab tho k tumaro amal tumaro mustaqbil banatho"
+    },
+    {
+      "english": "Teacher can you explain this word skill",
+      "shina": "Ustaz tus yi lafz samjha sakotho"
+    },
+    {
+      "english": "Yes means a special ability like coding or painting",
+      "shina": "Awo matlab tho khas qabiliyat jaise coding ya tasweer banaano"
+    },
+    {
+      "english": "Do you have skills in programming",
+      "shina": "Tumar programming e koi hisaalat he"
+    },
+    {
+      "english": "Yes I know Python and JavaScript",
+      "shina": "Awo mus Python or JavaScript jum"
+    },
+    {
+      "english": "Let s practice speaking Shina How do you say river",
+      "shina": "Asay Shina bolna practice kharum River kado bol tho"
+    },
+    {
+      "english": "River is Nehar in Shina",
+      "shina": "River Shina e tho"
+    },
+    {
+      "english": "Correct And what is crow",
+      "shina": "Durust Or kado tho"
+    },
+    {
+      "english": "is a black bird that says kaa kaa",
+      "shina": "ek kala chirya tho jo kaa kaa bol tho"
+    },
+    {
+      "english": "Teacher how do I say I m from Gilgit",
+      "shina": "Ustaz I m from Gilgit kado bol tho"
+    },
+    {
+      "english": "You say Mu gilgit no hans",
+      "shina": "Tus bol tho Mu gilgit no hans"
+    },
+    {
+      "english": "Thank you Can we talk about festivals next",
+      "shina": "Shukriya Asay agay tyohar e hawali gup kharum"
+    },
+    {
+      "english": "Sure Which Shina festival do you like",
+      "shina": "Zaroor Tumar pasandidah Shina tyohar kon tho"
+    },
+    {
+      "english": "I love Navroz because of the music and dance",
+      "shina": "Musay Navroz bohat pasand tho musik or nat de waja se"
+    },
+    {
+      "english": "Great choice Nat dance is my favorite too",
+      "shina": "Bara acha pasand Nat ga musaro pasandidah tho"
+    },
+    {
+      "english": "Teacher what s the word for friend in Shina",
+      "shina": "Ustaz Shina e friend ka lafz kado tho"
+    },
+    {
+      "english": "Friend is Yal For example Mu yal tum I am your friend",
+      "shina": "Friend tho Maslan Mu yal tum"
+    },
+    {
+      "english": "Can you give us homework to write 5 Shina words",
+      "shina": "Tus asay ghar ka kaam de sakotho 5 Shina lafz likhno ka"
+    },
+    {
+      "english": "Yes Write these hand path say tea God",
+      "shina": "Awo Yi lafz likho"
+    },
+    {
+      "english": "We will practice and show you tomorrow",
+      "shina": "Asay practice kharum or tuso fala dikha tho"
+    },
+    {
+      "english": "Teacher how do you say book in Shina",
+      "shina": "Ustaz book Shina e kado bol tho"
+    },
+    {
+      "english": "Book is Kitab Example Yi kitab bara acha tho This book is very good",
+      "shina": "Book tho Maslan Yi kitab bara acha tho"
+    },
+    {
+      "english": "How do you pronounce skill",
+      "shina": "Tus kado talafuz thoro"
+    },
+    {
+      "english": "Say Hisaalat Stress the sa part",
+      "shina": "Bolo Hisaalat Sa par zor dejo"
+    },
+    {
+      "english": "Can you use in a sentence",
+      "shina": "Tus ek jumla e use kara sakotho"
+    },
+    {
+      "english": "Yes Musaro programming e hisaalat tho I have skills in programming",
+      "shina": "Awo Musaro programming e hisaalat tho"
+    },
+    {
+      "english": "What do people eat during Navroz",
+      "shina": "Navroz e log kado khara tho"
+    },
+    {
+      "english": "They make sweet rice and bread",
+      "shina": "Log or banara tho"
+    },
+    {
+      "english": "Do you wear traditional clothes on festivals",
+      "shina": "Tyohar e tus geli poshak peetharo"
+    },
+    {
+      "english": "Yes we wear Shina dress with embroidery",
+      "shina": "Awo asay peetharo kaarigar e kam de sath"
+    },
+    {
+      "english": "What s the Shina word for music",
+      "shina": "Shina e music ka lafz kado tho"
+    },
+    {
+      "english": "Music is Saaz Example Yi saaz bara khushgawar tho This music is very pleasant",
+      "shina": "Music tho Maslan Yi saaz bara khushgawar tho"
+    },
+    {
+      "english": "Teacher how do I say debugging code in Shina",
+      "shina": "Ustaz debugging code Shina e kado bol tho"
+    },
+    {
+      "english": "Say Code durust karno Example Mus code durust karum I debugged the code",
+      "shina": "Bolo Maslan Mus code durust karum"
+    },
+    {
+      "english": "What s the Shina word for algorithm",
+      "shina": "Shina e algorithm ka lafz kado tho"
+    },
+    {
+      "english": "We use as a loanword Example Yi algorithm acha tho This algorithm is good",
+      "shina": "Asay istimal tharo Maslan Yi algorithm acha tho"
+    },
+    {
+      "english": "How do you say database",
+      "shina": "Database kado bol tho"
+    },
+    {
+      "english": "Database is Example Yi database bara bhari tho This database is very large",
+      "shina": "Database tho Maslan Yi database bara bhari tho"
+    },
+    {
+      "english": "My phone isn t working Can you help",
+      "shina": "Mujaro phone kaam na thoro Tus madad kara sakotho"
+    },
+    {
+      "english": "Restart it Say Phone restart karo",
+      "shina": "Dubara chalao Bolo"
+    },
+    {
+      "english": "I m late because of the river flood",
+      "shina": "Mus deri thum e paani de waja se"
+    },
+    {
+      "english": "Stay safe Avoid flooded areas",
+      "shina": "Hifazat rako to door rako"
+    },
+    {
+      "english": "How do you say hospital in Shina",
+      "shina": "Shina e hospital kado bol tho"
+    },
+    {
+      "english": "Hospital is Example Musaro dada espatar e han My grandfather is in the hospital",
+      "shina": "Hospital tho Maslan Musaro dada espatar e han"
+    },
+    {
+      "english": "What s the Shina proverb for patience",
+      "shina": "Sabr e hawali Shina kahawat kado tho"
+    },
+    {
+      "english": "Slowly you ll reach the goal",
+      "shina": "Dheere dheere re manzil payi"
+    },
+    {
+      "english": "Explain As you sow so shall you reap",
+      "shina": "ka matlab samjhao"
+    },
+    {
+      "english": "It means your actions define your results Tumaro amal tumaro natija banatho",
+      "shina": "Yi matlab tho k tumaro amal tumaro natija banatho"
+    },
+    {
+      "english": "How do you say I will study in Shina",
+      "shina": "I will study Shina e kado bol tho"
+    },
+    {
+      "english": "Say Mus parh tho Example Mus fala parh tho I will study tomorrow",
+      "shina": "Bolo Mus parh tho Maslan Mus fala parh tho"
+    },
+    {
+      "english": "What s the past tense of eat",
+      "shina": "Eat e maazi kado tho"
+    },
+    {
+      "english": "Ate is khyar thum Example Mus khyar thum I ate",
+      "shina": "Ate khyar thum tho Maslan Mus khyar thum"
+    },
+    {
+      "english": "How do you say I am learning",
+      "shina": "I am learning kado bol tho"
+    },
+    {
+      "english": "Say Mus seekh tho Example Mus Shina seekh tho I am learning Shina",
+      "shina": "Bolo Mus seekh tho Maslan Mus Shina seekh tho"
+    },
+    {
+      "english": "Let s pretend you re a shopkeeper How much is this shawl",
+      "shina": "Asay drama kharum k tus dukanadar han Yi kitno tho"
+    },
+    {
+      "english": "Do hazar rupay Two thousand rupees",
+      "shina": "Do hazar rupay"
+    },
+    {
+      "english": "Too expensive I can t buy expensive",
+      "shina": "Bara mehnga Mus mehnga na kharid sakum"
+    },
+    {
+      "english": "Okay One thousand rupees Final offer",
+      "shina": "Thik he ek hazar rupay Akhri offer"
+    },
+    {
+      "english": "What s the Shina word for mountain",
+      "shina": "Shina e mountain ka lafz kado tho"
+    },
+    {
+      "english": "Mountain is Pahaar Example Yi pahaar bara unchu tho This mountain is very high",
+      "shina": "Mountain tho Maslan Yi pahaar bara unchu tho"
+    },
+    {
+      "english": "Have you climbed Rakaposhi Peak",
+      "shina": "Tus charh phicho"
+    },
+    {
+      "english": "Yes Mus rakposhi charh phichum I climbed Rakaposhi",
+      "shina": "Awo Mus rakposhi charh phichum"
+    },
+    {
+      "english": "How do you form a conditional sentence like If I study I will pass",
+      "shina": "Shina e If I study I will pass kado jumla banatho"
+    },
+    {
+      "english": "Say Agar mus parhum phir mus pass thum",
+      "shina": "Bolo Agar mus parhum phir mus pass thum"
+    },
+    {
+      "english": "What s the passive voice of The teacher taught the lesson",
+      "shina": "The teacher taught the lesson e passive voice kado tho"
+    },
+    {
+      "english": "Lesson ustaz de zariye parhayo gyo The lesson was taught by the teacher",
+      "shina": "Lesson ustaz de zariye parhayo gyo"
+    },
+    {
+      "english": "How do you say engineer in Shina",
+      "shina": "Shina e engineer kado bol tho"
+    },
+    {
+      "english": "Engineer is Example Mus ek engineer banum I will become an engineer",
+      "shina": "Engineer tho Maslan Mus ek engineer banum"
+    },
+    {
+      "english": "What skills do I need to be a doctor",
+      "shina": "banano ka lae koi hisaalat chahiye"
+    },
+    {
+      "english": "patience and علم knowledge Example Doctor e ilm or sabr dono chahiye",
+      "shina": "or علم Maslan Doctor e ilm or sabr dono chahiye"
+    },
+    {
+      "english": "How do you say I m excited for the festival",
+      "shina": "I m excited for the festival kado bol tho"
+    },
+    {
+      "english": "Mus tyohar ka lae bohat utsuk thum",
+      "shina": "Mus tyohar ka lae bohat utsuk thum"
+    },
+    {
+      "english": "What s the Shina word for regret",
+      "shina": "Shina e regret ka lafz kado tho"
+    },
+    {
+      "english": "Regret is Example Musaro pachtawa tho I feel regret",
+      "shina": "Regret tho Maslan Musaro pachtawa tho"
+    },
+    {
+      "english": "What s the history of Hunza Valley",
+      "shina": "Valley e tareekh kado tho"
+    },
+    {
+      "english": "was a princely state People here are known for longevity",
+      "shina": "ek riyasti raj tha Yahan log lambi umar ka lae mashhur han"
+    },
+    {
+      "english": "How do you say ancestors in Shina",
+      "shina": "Shina e ancestors kado bol tho"
+    },
+    {
+      "english": "Ancestors are Example Hamaro ajdad bara hoshyar the Our ancestors were very wise",
+      "shina": "Ancestors tho Maslan Hamaro ajdad bara hoshyar the"
+    },
+    {
+      "english": "What climate change in Shina",
+      "shina": "Shina climate change kado bol tho"
+    },
+    {
+      "english": "How do you say solar energy",
+      "shina": "Solar energy kado bol tho"
+    },
+    {
+      "english": "How do you say I have a fever",
+      "shina": " kado bol tho"
+    },
+    {
+      "english": "How do you say I have a fever and headache",
+      "shina": "Bolo Musaro bukhar tho Maslan Musaro bukhar or sar dard tho"
+    },
+    {
+      "english": "What s the Shina word for medicine",
+      "shina": "Shina e medicine ka lafz kado tho"
+    },
+    {
+      "english": "This medicine is good for fever",
+      "shina": "Yi dwa bukhar ka lae acha tho"
+    },
+    {
+      "english": "Tell me a Shina folktale about fairies",
+      "shina": "Musay ek Shina qissa sunao hawali"
+    },
+    {
+      "english": "Once a fairy helped a farmer She said Mehnat kar phal zaroor milega Work hard you ll surely get results",
+      "shina": "Ek dafa ek pari ek kisaan ki madad ki Usay boli Mehnat kar phal zaroor milega"
+    },
+    {
+      "english": "What s the moral of this story",
+      "shina": "Yi qissa ka sabaq kado tho"
+    },
+    {
+      "english": "Hard work always pays off Mehnat ka phal meetha hotha",
+      "shina": "Mehnat hamesha kam aathi Mehnat ka phal meetha hotha"
+    },
+    {
+      "english": "Complete the sentence If you study you will succeed",
+      "shina": "Jumla puro karo Agar tum phir tum kamyaab"
+    },
+    {
+      "english": "Translate to Shina The river flows swiftly",
+      "shina": "Shina e tarjuma karo The river flows swiftly"
+    },
+    {
+      "english": "Darya tez de sath behta tho",
+      "shina": "Darya tez de sath behta tho"
+    },
+    {
+      "english": "What s the Shina term for democracy",
+      "shina": "Shina e democracy ka lafz kado tho"
+    },
+    {
+      "english": "democratic people voice matters",
+      "shina": "Democratic tho Maslan Jamhuriat mein awam ki awaz ahem he"
+    },
+    {
+      "english": "How do you say election campaign",
+      "shina": "Election campaign kado bol tho"
+    },
+    {
+      "english": "What is rocket in Shina",
+      "shina": "Shina e rocket ka lafz kado tho"
+    },
+    {
+      "english": "How do you say i was eating when he arrived",
+      "shina": "Mus khyar thumus jab us ayo."
+    },
+    {
+      "english": "Whats the future perfect tense of to write",
+      "shina": "Mus likh chuku thum"
+    }
+  ]
+}

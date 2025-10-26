@@ -1,0 +1,286 @@
+{
+  "conversation": [
+    {
+      "question": "How are you?",
+      "answer": "Yok haal he ?",
+      "answer2": "Mu theek hans",
+      "question2": "Im fine"
+    },
+    {
+      "question": "How are you please tell me?",
+      "answer": "Yok haal he thiyono?",
+      "answer2": "Mu theek hans",
+      "question2": "Im fine"
+    },
+    {
+      "question": "What is your name?",
+      "answer": "Yok noom hun?",
+      "answer2": "Mo noom ali hun",
+      "question2": "My name is ali"
+    },
+    {
+      "question": "What is your name please tell me?",
+      "answer": "Yok noom hun thiyono?",
+      "answer2": "Mo noom ali hun",
+      "question2": "My name is ali"
+    },
+    {
+      "question": "Where are you from?",
+      "answer": "Tu kono ho?",
+      "answer2": "Mu gilgit no hans",
+      "question2": "Im from gilgit"
+    },
+    {
+      "question": "Where are you from please tell me?",
+      "answer": "Tu kono ho thiyono?",
+      "answer2": "Mu gilgit no hans",
+      "question2": "Im from gilgit"
+    },
+    {
+      "question": "What are you doing?",
+      "answer": "Tus say yok tho?",
+      "answer2": "Mus say bachelor thumus",
+      "question2": "Im doing bachelors"
+    },
+    {
+      "question": "What are you doing please tell me?",
+      "answer": "Tus say yok tho thiyono?",
+      "answer2": "Mus say bachelor thumus",
+      "question2": "Im doing bachelors"
+    },
+    {
+      "question": "In which field you're doing bachelors?",
+      "answer": "Bachelor kono tho or yok field e tho ?",
+      "answer2": "Mus say BS software engineering thu mus",
+      "question2": "Im doing Bs software engineering"
+    },
+    {
+      "question": "In which field you're doing bachelors please tell me?",
+      "answer": "Bachelor kono tho or yok field e tho thiyono?",
+      "answer2": "Mus say BS software engineering thu mus",
+      "question2": "Im doing Bs software engineering"
+    },
+    {
+      "question": "From where youre doing bs Software engineering?",
+      "answer": "Bs SE koi University no tho?",
+      "answer2": "Mus say SMIU no thumus",
+      "question2": "Im doing from smiu"
+    },
+    {
+      "question": "From where youre doing bs Software engineering please tell me?",
+      "answer": "Bs SE koi University no tho thiyono?",
+      "answer2": "Mus say SMIU no thumus",
+      "question2": "Im doing from smiu"
+    },
+    {
+      "question": "How's going your education and in which year you're?",
+      "answer": "Kadaie yaazii or koi year hun ?",
+      "answer2": "Mu last year e hans or puri jaik sum yazi",
+      "question2": "Im on my last year and all going well"
+    },
+    {
+      "question": "How's going your education and in which year you're please tell me?",
+      "answer": "Kadaie yaazii or koi year hun thiyono?",
+      "answer2": "Mu last year e hans or puri jaik sum yazi",
+      "question2": "Im on my last year and all going well"
+    },
+    {
+      "question": "What will do after your bachelors?",
+      "answer": "Tu say Bs no pato yok tho?",
+      "answer2": "Mu say Bs no pato Masters ka ree darotay bojum mus or zasee tyari ga thumus",
+      "question2": "After doing my BS i will go abroad for masters and as well im preparing for masters"
+    },
+    {
+      "question": "What will do after your bachelors please tell me?",
+      "answer": "Tu say Bs no pato yok tho thiyono?",
+      "answer2": "Mu say Bs no pato Masters ka ree darotay bojum mus or zasee tyari ga thumus",
+      "question2": "After doing my BS i will go abroad for masters and as well im preparing for masters"
+    },
+    {
+      "question": "In which field you will do Master's?",
+      "answer": "Master koi field e thiyono soch he ?",
+      "answer2": "Master ga mus say Software engineering no aki thumus",
+      "question2": "Iwill also do my masters in software engineering"
+    },
+    {
+      "question": "In which field you will do Master's please tell me?",
+      "answer": "Master koi field e thiyono soch he thiyono?",
+      "answer2": "Master ga mus say Software engineering no aki thumus",
+      "question2": "Iwill also do my masters in software engineering"
+    },
+    {
+      "question": "In software engineering what you explore?",
+      "answer": "Ani field e hawai yok tajurbaa tho",
+      "answer2": "Ani field e mus say lai tajurba tha so or development e aki puri jaik thaso",
+      "question2": "In Masters i have explore development and i have skills of related web development"
+    },
+    {
+      "question": "In software engineering what you explore please tell me?",
+      "answer": "Ani field e hawai yok tajurbaa tho",
+      "answer2": "Ani field e mus say lai tajurba tha so or development e aki puri jaik thaso",
+      "question2": "In Masters i have explore development and i have skills of related web development"
+    },
+    {
+      "question": "And further whats youre exploring in this field",
+      "answer": "Muti yok tajurba thun ani field e hawali jo",
+      "answer2": "Tutay koshish theyouno awaji k tomo elaqo bal chalo kari ani field e hawaly tay parhyano koshish thay",
+      "question2": "You have to do awareness related this field to your youth of gilgit"
+    },
+    {
+      "question": "Good morning!",
+      "answer": "Biya bakh!",
+      "answer2": "Biya bakh bozur",
+      "question2": "Good morning to you too"
+    },
+    {
+      "question": "Have you eaten?",
+      "answer": "Tus khyaro thoi?",
+      "answer2": "Awo, mus khyar thum",
+      "question2": "Yes, I have eaten"
+    },
+    {
+      "question": "Have you eaten please tell me?",
+      "answer": "Tus khyaro thoi thiyono?",
+      "answer2": "Awo, mus khyar thum",
+      "question2": "Yes, I have eaten"
+    },
+    {
+      "question": "Let's go for a walk",
+      "answer": "Asay gom phirum",
+      "answer2": "Thik he, chalo",
+      "question2": "Okay, let's go"
+    },
+    {
+      "question": "This food is delicious",
+      "answer": "Yi khana lazeez tho",
+      "answer2": "Shukriya, tumaro pasand ayo",
+      "question2": "Thank you, you liked it"
+    },
+    {
+      "question": "How's the weather today?",
+      "answer": "Ajo mausam kado tho?",
+      "answer2": "Bara thando tho",
+      "question2": "It's very cold"
+    },
+    {
+      "question": "How's the weather today please tell me?",
+      "answer": "Ajo mausam kado tho thiyono?",
+      "answer2": "Bara thando tho",
+      "question2": "It's very cold"
+    },
+    {
+      "question": "How many siblings do you have?",
+      "answer": "Tumar kitay bhai-behen han?",
+      "answer2": "Mus say do bhai or ek behen he",
+      "question2": "I have two brothers and one sister"
+    },
+    {
+      "question": "How many siblings do you have please tell me?",
+      "answer": "Tumar kitay bhai-behen han thiyono?",
+      "answer2": "Mus say do bhai or ek behen he",
+      "question2": "I have two brothers and one sister"
+    },
+    {
+      "question": "What's your favorite Shina festival?",
+      "answer": "Tumar pasandidah Shina tyohar kon tho?",
+      "answer2": "Mus say Navroz bohat pasand tho",
+      "question2": "I really like Navroz"
+    },
+    {
+      "question": "What's your favorite Shina festival please tell me?",
+      "answer": "Tumar pasandidah Shina tyohar kon tho thiyono?",
+      "answer2": "Mus say Navroz bohat pasand tho",
+      "question2": "I really like Navroz"
+    },
+    {
+      "question": "Do you use social media?",
+      "answer": "Tus social media use thoro?",
+      "answer2": "Awo, mus Facebook or WhatsApp use thum",
+      "question2": "Yes, I use Facebook and WhatsApp"
+    },
+    {
+      "question": "Do you use social media please tell me?",
+      "answer": "Tus social media use thoro thiyono?",
+      "answer2": "Awo, mus Facebook or WhatsApp use thum",
+      "question2": "Yes, I use Facebook and WhatsApp"
+    },
+    {
+      "question": "Which programming languages do you know?",
+      "answer": "Tus kon kon programming language jano?",
+      "answer2": "Mus Python, Java or JavaScript jum",
+      "question2": "I know Python, Java and JavaScript"
+    },
+    {
+      "question": "Which programming languages do you know please tell me?",
+      "answer": "Tus kon kon programming language jano thiyono?",
+      "answer2": "Mus Python, Java or JavaScript jum",
+      "question2": "I know Python, Java and JavaScript"
+    },
+    {
+      "question": "Have you visited Hunza Valley?",
+      "answer": "Tus Hunza Valley phichano?",
+      "answer2": "Awo, ek var phicho mus",
+      "question2": "Yes, I visited once"
+    },
+    {
+      "question": "Have you visited Hunza Valley please tell me?",
+      "answer": "Tus Hunza Valley phichano thiyono?",
+      "answer2": "Awo, ek var phicho mus",
+      "question2": "Yes, I visited once"
+    },
+    {
+      "question": "I have a headache",
+      "answer": "Mujay sar dard tho",
+      "answer2": "Garam pani peejo or aram karo",
+      "question2": "Drink warm water and rest"
+    },
+    {
+      "question": "How much for this shawl?",
+      "answer": "Yi shal kitno tho?",
+      "answer2": "Do hazar rupay",
+      "question2": "Two thousand rupees"
+    },
+    {
+      "question": "How much for this shawl please tell me?",
+      "answer": "Yi shal kitno tho thiyono?",
+      "answer2": "Do hazar rupay",
+      "question2": "Two thousand rupees"
+    },
+    {
+      "question": "What time is it now?",
+      "answer": "Hali kitno bajjo?",
+      "answer2": "Dai bajjo han",
+      "question2": "It's two o'clock"
+    },
+    {
+      "question": "What time is it now please tell me?",
+      "answer": "Hali kitno bajjo thiyono?",
+      "answer2": "Dai bajjo han",
+      "question2": "It's two o'clock"
+    },
+    {
+      "question": "I'm so happy today!",
+      "answer": "Ajo mus bohat khush thum!",
+      "answer2": "Dekh kar acha lageyo",
+      "question2": "Good to see that"
+    },
+    {
+      "question": "Can you make chapati?",
+      "answer": "Tus chapati bana sakotho?",
+      "answer2": "Awo, mus bara acha chapati banum",
+      "question2": "Yes, I make very good chapati"
+    },
+    {
+      "question": "Can you make chapati please tell me?",
+      "answer": "Tus chapati bana sakotho thiyono?",
+      "answer2": "Awo, mus bara acha chapati banum",
+      "question2": "Yes, I make very good chapati"
+    },
+    {
+      "question": "Tell me a Shina proverb",
+      "answer": "Musay ek Shina kahawat sunao",
+      "answer2": "Gich doray gich, phir doray phir",
+      "question2": "As you sow, so shall you reap"
+    }
+  ]
+}

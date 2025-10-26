@@ -1,0 +1,202 @@
+{
+    "conversation": [
+        {
+            "english": "How are you?",
+            "original": "Yok haal he ?",
+            "response_original": "Mu theek hans",
+            "response_english": "Im fine"
+        },
+        {
+            "english": "What is your name?",
+            "original": "Yok noom hun?",
+            "response_original": "Mo noom ali hun",
+            "response_english": "My name is ali"
+        },
+        {
+            "english": "Where are you from?",
+            "original": "Tu kono ho?",
+            "response_original": "Mu gilgit no hans",
+            "response_english": "Im from gilgit"
+        },
+        {
+            "english": "What are you doing?",
+            "original": "Tus say yok tho?",
+            "response_original": "Mus say bachelor thumus",
+            "response_english": "Im doing bachelors"
+        },
+        {
+            "english": "In which field you're doing bachelors?",
+            "original": "Bachelor kono tho or yok field e tho ?",
+            "response_original": "Mus say BS software engineering thu mus",
+            "response_english": "Im doing Bs software engineering"
+        },
+        {
+            "english": "From where youre doing bs Software engineering?",
+            "original": "Bs SE koi University no tho?",
+            "response_original": "Mus say SMIU no thumus",
+            "response_english": "Im doing from smiu"
+        },
+        {
+            "english": "How's going your education and in which year you're?",
+            "original": "Kadaie yaazii or koi year hun ?",
+            "response_original": "Mu last year e hans or puri jaik sum yazi",
+            "response_english": "Im on my last year and all going well"
+        },
+        {
+            "english": "What will do after your bachelors?",
+            "original": "Tu say Bs no pato yok tho?",
+            "response_original": "Mu say Bs no pato Masters ka ree darotay bojum mus or zasee tyari ga thumus",
+            "response_english": "After doing my BS i will go abroad for masters and as well im preparing for masters"
+        },
+        {
+            "english": "In which field you will do Master's?",
+            "original": "Master koi field e thiyono soch he ?",
+            "response_original": "Master ga mus say Software engineering no aki thumus",
+            "response_english": "Iwill also do my masters in software engineering"
+        },
+        {
+            "english": "In software engineering what you explore?",
+            "original": "Ani field e hawai yok tajurbaa tho",
+            "response_original": "Ani field e mus say lai tajurba tha so or development e aki puri jaik thaso",
+            "response_english": "In Masters i have explore development and i have skills of related web development"
+        },
+        {
+            "english": "And further whats youre exploring in this field",
+            "original": "Muti yok tajurba thun ani field e hawali jo",
+            "response_original": "Tutay koshish theyouno awaji k tomo elaqo bal chalo kari ani field e hawaly tay parhyano koshish thay",
+            "response_english": "You have to do awareness related this field to your youth of gilgit"
+        },
+        {
+            "english": "Yeah i have conducted many programs to give them awesomeness related the field and there interest is appreciated",
+            "original": "Awo yaah mus say zanotay awareness programe theyono koshish thumus or youth say lai koshish thei",
+            "response_original": "",
+            "response_english": ""
+        },
+        {
+            "english": "We have to do more help to guide them related the field",
+            "original": "Asay nowjawano kari muchotay khaliyoni kari lai korum theyono zarurt he",
+            "response_original": "",
+            "response_english": ""
+        },
+        {
+            "english": "Yes this field have the future and start working on it and also research",
+            "original": "Kiye tuw puri jaik door aaki anu field o hun tu bs ani aki theyo awaji aso tay",
+            "response_original": "",
+            "response_english": ""
+        },
+        {
+            "english": "Actually our youth are not well aware about it we have to help them",
+            "original": "Asal mano asay jako tay ani field o koi tajurba nush tuw asotay ani hawaly jo",
+            "response_original": "",
+            "response_english": ""
+        },
+        {
+            "english": "World is totally based on IT field and easy to work",
+            "original": "Kiye tuw ani field e bay sa duniyo puri korm theyon bonus",
+            "response_original": "",
+            "response_english": ""
+        },
+        {
+            "english": "Doing well job it will be very helpfull for your future also",
+            "original": "Lai sum tho ani field e future hun",
+            "response_original": "",
+            "response_english": ""
+        },
+        {
+            "english": "Good morning!",
+            "original": "Biya bakh!",
+            "response_original": "Biya bakh bozur",
+            "response_english": "Good morning to you too"
+        },
+        {
+            "english": "Have you eaten?",
+            "original": "Tus khyaro thoi?",
+            "response_original": "Awo, mus khyar thum",
+            "response_english": "Yes, I have eaten"
+        },
+        {
+            "english": "Let's go for a walk",
+            "original": "Asay gom phirum",
+            "response_original": "Thik he, chalo",
+            "response_english": "Okay, let's go"
+        },
+        {
+            "english": "This food is delicious",
+            "original": "Yi khana lazeez tho",
+            "response_original": "Shukriya, tumaro pasand ayo",
+            "response_english": "Thank you, you liked it"
+        },
+        {
+            "english": "How's the weather today?",
+            "original": "Ajo mausam kado tho?",
+            "response_original": "Bara thando tho",
+            "response_english": "It's very cold"
+        },
+        {
+            "english": "How many siblings do you have?",
+            "original": "Tumar kitay bhai-behen han?",
+            "response_original": "Mus say do bhai or ek behen he",
+            "response_english": "I have two brothers and one sister"
+        },
+        {
+            "english": "What's your favorite Shina festival?",
+            "original": "Tumar pasandidah Shina tyohar kon tho?",
+            "response_original": "Mus say Navroz bohat pasand tho",
+            "response_english": "I really like Navroz"
+        },
+        {
+            "english": "Do you use social media?",
+            "original": "Tus social media use thoro?",
+            "response_original": "Awo, mus Facebook or WhatsApp use thum",
+            "response_english": "Yes, I use Facebook and WhatsApp"
+        },
+        {
+            "english": "Which programming languages do you know?",
+            "original": "Tus kon kon programming language jano?",
+            "response_original": "Mus Python, Java or JavaScript jum",
+            "response_english": "I know Python, Java and JavaScript"
+        },
+        {
+            "english": "Have you visited Hunza Valley?",
+            "original": "Tus Hunza Valley phichano?",
+            "response_original": "Awo, ek var phicho mus",
+            "response_english": "Yes, I visited once"
+        },
+        {
+            "english": "I have a headache",
+            "original": "Mujay sar dard tho",
+            "response_original": "Garam pani peejo or aram karo",
+            "response_english": "Drink warm water and rest"
+        },
+        {
+            "english": "How much for this shawl?",
+            "original": "Yi shal kitno tho?",
+            "response_original": "Do hazar rupay",
+            "response_english": "Two thousand rupees"
+        },
+        {
+            "english": "What time is it now?",
+            "original": "Hali kitno bajjo?",
+            "response_original": "Dai bajjo han",
+            "response_english": "It's two o'clock"
+        },
+        {
+            "english": "I'm so happy today!",
+            "original": "Ajo mus bohat khush thum!",
+            "response_original": "Dekh kar acha lageyo",
+            "response_english": "Good to see that"
+        },
+        {
+            "english": "Can you make chapati?",
+            "original": "Tus chapati bana sakotho?",
+            "response_original": "Awo, mus bara acha chapati banum",
+            "response_english": "Yes, I make very good chapati"
+        },
+        {
+            "english": "Tell me a Shina proverb",
+            "original": "Musay ek Shina kahawat sunao",
+            "response_original": "Gich doray gich, phir doray phir",
+            "response_english": "As you sow, so shall you reap"
+        }
+    ]
+}

@@ -1,0 +1,116 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi there",
+                "Good morning",
+                "Good evening",
+                "Hey buddy",
+                "Hello friend",
+                "Nice to meet you",
+                "Howdy",
+                "Hey there",
+                "Greetings",
+                "How is your day going?"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "See you soon",
+                "Take care",
+                "Farewell",
+                "Goodbye my friend",
+                "Bye for now",
+                "Catch you later",
+                "Until next time",
+                "Have a great day",
+                "I gotta go",
+                "See you around"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "small_talk",
+            "patterns": [
+                "How's the weather today?",
+                "What's your favorite movie?",
+                "Tell me something interesting",
+                "What's your hobby?",
+                "Any book recommendations?",
+                "How do you spend your time?",
+                "Do you like music?",
+                "What is your favorite food?",
+                "Tell me a joke",
+                "Do you like sports?"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "travel",
+            "patterns": [
+                "Where do you want to travel?",
+                "Suggest me a tourist destination",
+                "Best places to visit?",
+                "I need a vacation",
+                "Can you plan my trip?",
+                "Give me a travel guide",
+                "Where should I go next?",
+                "What are the top travel spots?",
+                "Tell me about famous landmarks",
+                "Best countries to visit?"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "food",
+            "patterns": [
+                "What should I eat today?",
+                "Suggest me a good restaurant",
+                "Tell me about street food",
+                "What’s a healthy meal option?",
+                "Best fast food choices?",
+                "What’s your favorite dish?",
+                "Do you like pizza?",
+                "Tell me about international cuisines",
+                "I want to try something new",
+                "What’s a good dessert?"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "technology",
+            "patterns": [
+                "Tell me about AI",
+                "What’s the latest tech news?",
+                "Which phone should I buy?",
+                "Best laptop for work?",
+                "What is cloud computing?",
+                "Explain blockchain to me",
+                "What’s the best programming language?",
+                "How do I learn coding?",
+                "Recommend a good tech gadget",
+                "Tell me about cybersecurity"
+            ],
+            "context_set": ""
+        },
+        {
+            "tag": "work",
+            "patterns": [
+                "I need career advice",
+                "Tell me about remote jobs",
+                "How do I prepare for an interview?",
+                "Best skills to learn?",
+                "How to improve productivity?",
+                "Tell me about freelancing",
+                "How do I manage stress at work?",
+                "What’s a good work-life balance?",
+                "How to stay motivated?",
+                "Best jobs in 2025?"
+            ],
+            "context_set": ""
+        }
+    ]
+}
